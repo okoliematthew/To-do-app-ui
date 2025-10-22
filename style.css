@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  /* TYPOGRAPHY */
+  --fontFamily: "Montserrat", sans-serif;
+  --fontSize-small: 0.875rem;
+  --fontSize-smaller: 0.75rem;
+  --fontSize-medium: 1rem;
+  --fontSize-large: 1.25rem;
+  --fontSize-xl: 1.5rem;
+  --fontSize-xxl: 3rem;
+  --lineHeight-medium: 24px;
+  --lineHeight-big: 32px;
+  --letterSpacing-small: -1px;
+  --letterSpacing-medium: -0.5px;
+  --letterSpacing-normal: -0.85px;
+  --letterSpacing-large: 1px;
+  --fontWeight-light: 300;
+  --fontWeight-medium: 500;
+  --fontWeight-semiBold: 600;
+  --fontWeight-Bold: 700;
+
+  /* Color */
+  --bgColor1: #fcfbfb;
+  --bgColor2: #f0eeef;
+  --bgColor3: #d9d9d9;
+  --bodyTextColor1: #535353;
+  --bodyTextColor2: #242424;
+  --linkTextColor: #074bb1;
+  --primaryButtonColor: #e7706b;
+  --primaryButtonColor2: #60bd62;
+  --onPrimaryButtonColor: #ffffff;
+  --borderColor: #b6b3b3;
+  --dowColor: rgba(0, 0, 0, 0.15);
+  --dowColor2: rgba(0, 0, 0, 0.5);
+  --dowColor3: rgba(255, 255, 255, 0.2);
+  --dowColor4: rgba(255, 255, 255, 0.7);
+
+  /* SPACING */
+  --space1: 0.25rem;
+  --space2: 0.5rem;
+  --space25: 0.75rem;
+  --space3: 1rem;
+  --space4: 1.5rem;
+  --space5: 4rem;
+  --space6: 10rem;
+
+  /* Clamp Variables */
+  --minimumSize: 1rem;
+  --maximumSize: 3rem;
+  --clampVariable: clamp(var(--minimumSize), 2rem + 1vw, var(--maximumSize));
+
+  /* Shadow Variables */
+  --offsetX: 0;
+  --offsetY: 4px;
+  --dowBlur: 32px;
+  --dowSpread: 2px;
+}

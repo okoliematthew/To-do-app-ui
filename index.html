@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO-APP</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <section class="to-do-app-main-cnt">
+      <div class="menu-cnt">
+        <div class="top-menu-cnt">
+          <div class="menu-and-search-area-cnt">
+            <div class="menu-and-icon">
+              <h2>Menu</h2>
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="search-area">
+              <label for="search"></label>
+              <input
+                type="text"
+                id="search"
+                placeholder="Search"
+                name="search"
+              />
+            </div>
+          </div>
+          <div class="menu-task-cnt">
+            <p>Tasks</p>
+            <div class="task-with-notification-cnt">
+              <div class="task-and-icon">
+                <i class="fa-solid fa-forward"></i>
+                <p>Upcoming</p>
+              </div>
+              <div class="notification-cnt">
+                <p>7</p>
+              </div>
+            </div>
+            <div class="task-with-notification-cnt">
+              <div class="task-and-icon">
+                <i class="fa-solid fa-list"></i>
+                <p>Today</p>
+              </div>
+              <div class="notification-cnt">
+                <p>3</p>
+              </div>
+            </div>
+            <div class="task-without-notification-cnt">
+              <i class="fa-solid fa-calendar"></i>
+              <p>Calender</p>
+            </div>
+            <div class="task-without-notification-cnt">
+              <i class="fa-solid fa-note-sticky"></i>
+              <p>Sticky wall</p>
+            </div>
+          </div>
+          <div class="menu-list-cnt">
+            <p>LISTS</p>
+            <div class="lists-cnt">
+              <div class="list-cnt">
+                <div class="box-and-text">
+                  <div class="red-box"></div>
+                  <p>Personal</p>
+                </div>
+                <p>3</p>
+              </div>
+              <div class="list-cnt">
+                <div class="box-and-text">
+                  <div class="blue-box"></div>
+                  <p>Work</p>
+                </div>
+                <p>4</p>
+              </div>
+              <div class="list-cnt">
+                <div class="box-and-text">
+                  <div class="yellow-box"></div>
+                  <p>Gym</p>
+                </div>
+                <p>2</p>
+              </div>
+            </div>
+            <div class="add-new-list-cnt">
+              <i class="fa-solid fa-plus"></i>
+              <p>Add New List</p>
+            </div>
+          </div>
+          <div class="menu-tags-cnt">
+            <p>TAGS</p>
+            <div class="tags-cnt">
+              <p>Tag 1</p>
+              <p>Tag 2</p>
+              <p>+ Add Tag</p>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-menu-cnt">
+          <div class="setting-cnt">
+            <i class="fa-solid fa-sliders"></i>
+            <p>Settings</p>
+          </div>
+          <div class="sign-out-cnt">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <p>Sign out</p>
+          </div>
+        </div>
+      </div>
+      <div class="today-cnt">
+        <div class="today-and-add-new-task-cnt">
+          <div class="today-text-and-notification">
+            <h1>Today</h1>
+            <p>5</p>
+          </div>
+          <div class="add-new-task">
+            <i class="fa-solid fa-plus"></i>
+            <p>Add New Task</p>
+          </div>
+        </div>
+      </div>
+      <div class="task-cnt"></div>
+    </section>
+  </body>
+</html>
