@@ -15,7 +15,9 @@
   </head>
   <body>
     <section class="to-do-app-main-cnt">
+      <!-- Menu section -->
       <div class="menu-cnt">
+        <!-- Top menu section -->
         <div class="top-menu-cnt">
           <div class="menu-and-search-area-cnt">
             <div class="menu-and-icon">
@@ -23,6 +25,7 @@
               <i class="fa-solid fa-bars"></i>
             </div>
             <div class="search-area">
+              <i class="fa-solid fa-magnifying-glass"></i>
               <label for="search"></label>
               <input
                 type="text"
@@ -33,7 +36,10 @@
             </div>
           </div>
           <div class="menu-task-cnt">
-            <p>Tasks</p>
+            <div class="top-line-cnt">
+              <hr />
+            </div>
+            <p>TASKS</p>
             <div class="task-with-notification-cnt">
               <div class="task-and-icon">
                 <i class="fa-solid fa-forward"></i>
@@ -62,6 +68,9 @@
             </div>
           </div>
           <div class="menu-list-cnt">
+            <div class="top-line-cnt">
+              <hr />
+            </div>
             <p>LISTS</p>
             <div class="lists-cnt">
               <div class="list-cnt">
@@ -69,21 +78,27 @@
                   <div class="red-box"></div>
                   <p>Personal</p>
                 </div>
-                <p>3</p>
+                <div class="notification-cnt">
+                  <p>3</p>
+                </div>
               </div>
               <div class="list-cnt">
                 <div class="box-and-text">
                   <div class="blue-box"></div>
                   <p>Work</p>
                 </div>
-                <p>4</p>
+                <div class="notification-cnt">
+                  <p>4</p>
+                </div>
               </div>
               <div class="list-cnt">
                 <div class="box-and-text">
                   <div class="yellow-box"></div>
                   <p>Gym</p>
                 </div>
-                <p>2</p>
+                <div class="notification-cnt">
+                  <p>2</p>
+                </div>
               </div>
             </div>
             <div class="add-new-list-cnt">
@@ -92,6 +107,9 @@
             </div>
           </div>
           <div class="menu-tags-cnt">
+            <div class="top-line-cnt">
+              <hr />
+            </div>
             <p>TAGS</p>
             <div class="tags-cnt">
               <p>Tag 1</p>
@@ -111,6 +129,7 @@
           </div>
         </div>
       </div>
+      <!-- Today section -->
       <div class="today-cnt">
         <div class="today-and-add-new-task-cnt">
           <div class="today-text-and-notification">
@@ -122,8 +141,139 @@
             <p>Add New Task</p>
           </div>
         </div>
+        <div class="today-lists-cnt">
+          <div class="today-list">
+            <hr />
+            <div class="box-text-and-icon-cnt">
+              <div class="box-and-text">
+                <div class="box-no-cnt"></div>
+                <p>Complete task 5 of your project</p>
+              </div>
+              <div class="today-list-icon">
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="today-list">
+            <hr />
+            <div class="box-text-and-icon-cnt">
+              <div class="box-and-text">
+                <div class="box-no-cnt"></div>
+                <p>Update your resume</p>
+              </div>
+              <div class="today-list-icon">
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="today-list">
+            <hr />
+            <div class="box-text-and-icon-cnt">
+              <div class="box-and-text">
+                <div class="box-no-cnt"></div>
+                <p>Consult accountant</p>
+              </div>
+              <div class="today-list-icon">
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="today-list">
+            <hr />
+            <div class="box-text-and-icon-cnt">
+              <div class="box-and-text">
+                <div class="box-no-cnt"></div>
+                <p>Do your laundry</p>
+              </div>
+              <div class="today-list-icon">
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+          </div>
+          <div class="today-list">
+            <hr />
+            <div class="box-text-and-icon-cnt">
+              <div class="box-and-text">
+                <div class="box-no-cnt"></div>
+                <p>Cut your hair</p>
+              </div>
+              <div class="today-list-icon">
+                <i class="fa-solid fa-angle-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="task-cnt"></div>
+      <!-- Task section -->
+      <div class="task-cnt">
+        <div class="top-task-cnt">
+          <div class="create-task-cnt">
+            <h2>Task:</h2>
+            <div class="create-task-setup-cnt">
+              <div class="task-input-cnt">
+                <label for="task name"></label>
+                <input
+                  type="text"
+                  id="task name"
+                  placeholder="Task name"
+                  name="task name"
+                />
+              </div>
+              <div class="task-textarea-cnt">
+                <label for="textarea"></label>
+                <textarea
+                  name="task Description"
+                  placeholder="Description"
+                  id="textarea"
+                ></textarea>
+              </div>
+              <div class="task-select-list-cnt">
+                <p>List</p>
+                <div class="select-list-cnt">
+                  <label for="lists"></label>
+                  <select name="lists" id="lists">
+                    <option value="">Select a list</option>
+                    <option value="personal">Personal</option>
+                    <option value="work">Work</option>
+                    <option value="gym">Gym</option>
+                  </select>
+                </div>
+              </div>
+              <div class="due-date">
+                <p>Due date</p>
+                <div class="due-date-input-field">
+                  <label for="date"></label>
+                  <input
+                    type="text"
+                    name="date"
+                    id="date"
+                    placeholder="dd/mm/yyyy"
+                  />
+                  <i class="fa-regular fa-calendar"></i>
+                </div>
+              </div>
+              <div class="task-tag-cnt">
+                <p>Tags</p>
+                <div class="tags-cnt">
+                  <p>Tag 1</p>
+                  <p>+ Add Tag</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtask-cnt">
+            <h2>Subtasks:</h2>
+            <div class="add-new-subtask-cnt">
+              <i class="fa-solid fa-plus"></i>
+              <p>Add New Subtask</p>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-task-cnt">
+          <div class="delete-task-cnt"><button>Delete Task</button></div>
+          <div class="save-changes-cnt"><button>Save Changes</button></div>
+        </div>
+      </div>
     </section>
   </body>
 </html>
